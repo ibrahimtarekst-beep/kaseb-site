@@ -1,0 +1,4 @@
+# الموقع جاهز في site/ (يولّده build.py)، فلا يحتاج Netlify إلى بناء
+[build]
+  publish = "site"
+  command = ""
